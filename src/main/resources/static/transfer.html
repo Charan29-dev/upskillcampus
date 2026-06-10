@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayVault - Send Money</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-wallet"></i></div>
+                <h2>PayVault</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item"><i class="fa-solid fa-border-all"></i> Dashboard</a>
+                <a href="transfer.html" class="nav-item active"><i class="fa-solid fa-money-bill-transfer"></i> Send Money</a>
+                <a href="link-bank.html" class="nav-item"><i class="fa-solid fa-building-columns"></i> Link Bank</a>
+            </nav>
+            <div class="nav-footer">
+                <a href="login.html" class="nav-item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search contacts...">
+                </div>
+                <div class="user-actions">
+                    <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=User&background=3b82f6&color=fff&rounded=true" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">User Name</span>
+                            <span class="user-role">upi@id</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="page-header">
+                    <h1>Send Money</h1>
+                    <p>Instant UPI transfers directly from your linked bank account</p>
+                </div>
+                <div class="content-card" style="max-width: 600px;">
+                    <form id="transferForm">
+                        <div class="form-group">
+                            <label>Pay From</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-building-columns"></i>
+                                <select id="selectBank" required>
+                                    <option value="">Loading Linked Banks...</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Pay To (UPI ID)</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-at"></i>
+                                <input type="text" id="toUpiId" placeholder="e.g. friend@payvault" required>
+                            </div>
+                        </div>
+
+                        <div class="grid-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                            <div class="form-group">
+                                <label>Amount (₹)</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                                    <input type="number" id="amount" min="1" placeholder="0.00" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Add a Note</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-pen"></i>
+                                    <input type="text" id="note" placeholder="What's this for?">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100" style="margin-top: 15px;">Send Money Securely <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i></button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js?v=3"></script>
+</body>
+</html>

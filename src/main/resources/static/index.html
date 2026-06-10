@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayVault - Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-wallet"></i></div>
+                <h2>PayVault</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item active"><i class="fa-solid fa-border-all"></i> Dashboard</a>
+                <a href="transfer.html" class="nav-item"><i class="fa-solid fa-money-bill-transfer"></i> Send Money</a>
+                <a href="link-bank.html" class="nav-item"><i class="fa-solid fa-building-columns"></i> Link Bank</a>
+            </nav>
+            <div class="nav-footer">
+                <a href="login.html" class="nav-item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search contacts...">
+                </div>
+                <div class="user-actions">
+                    <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=User&background=3b82f6&color=fff&rounded=true" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">User Name</span>
+                            <span class="user-role">upi@id</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="hero-section" style="display:flex; gap: 20px;">
+                    <div class="balance-card" style="flex: 1;">
+                        <h3>Total Linked Balance</h3>
+                        <div class="balance-amount">₹0.00</div>
+                        <div class="card-details">
+                            <span>Ready for instant payments</span>
+                            <i class="fa-brands fa-google-pay" style="font-size:24px;"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="content-card" style="display:flex; align-items:center; gap:20px; background: linear-gradient(135deg, var(--primary-color), var(--accent-blue)); color: white;">
+                        <div id="qrCodeContainer">
+                            <!-- QR Code injected here -->
+                        </div>
+                        <div>
+                            <h3>Scan to Pay Me</h3>
+                            <p style="opacity: 0.8; margin-top:5px; font-size:14px;">UPI ID: <strong class="user-role"></strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <div class="card-header">
+                        <h3>Recent Transactions</h3>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="transaction-list" id="transactionList">
+                        <!-- Transactions injected here by script.js -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js?v=3"></script>
+</body>
+</html>

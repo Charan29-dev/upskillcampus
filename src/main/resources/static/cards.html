@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpSkill Bank - Cards</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <h2>UpSkill Bank</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item"><i class="fa-solid fa-border-all"></i> Dashboard</a>
+                <a href="transfer.html" class="nav-item"><i class="fa-solid fa-money-bill-transfer"></i> Transfer Funds</a>
+                <a href="accounts.html" class="nav-item"><i class="fa-solid fa-wallet"></i> Accounts</a>
+                <a href="cards.html" class="nav-item active"><i class="fa-solid fa-credit-card"></i> Cards</a>
+                <a href="analytics.html" class="nav-item"><i class="fa-solid fa-chart-pie"></i> Analytics</a>
+                <a href="settings.html" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            </nav>
+            <div class="nav-footer">
+                <a href="login.html" class="nav-item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="user-actions">
+                    <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=John+Doe&background=3b82f6&color=fff&rounded=true" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">John Doe</span>
+                            <span class="user-role">ACC1001</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="page-header">
+                    <h1>My Cards</h1>
+                    <p>Manage your credit and debit cards</p>
+                </div>
+                <div class="hero-section">
+                    <div class="credit-card">
+                        <div class="card-top">
+                            <i class="fa-brands fa-cc-visa"></i>
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+                        <div class="card-middle">
+                            <div class="chip"></div>
+                            <div class="card-number">**** **** **** 4582</div>
+                        </div>
+                        <div class="card-bottom">
+                            <div class="card-holder">
+                                <span class="label">Card Holder</span>
+                                <span class="value">JOHN DOE</span>
+                            </div>
+                            <div class="card-expires">
+                                <span class="label">Expires</span>
+                                <span class="value">12/28</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-card">
+                        <h3>Card Settings</h3>
+                        <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 16px;">
+                            <button class="btn btn-secondary w-100"><i class="fa-solid fa-snowflake"></i> Freeze Card</button>
+                            <button class="btn btn-secondary w-100"><i class="fa-solid fa-eye-slash"></i> View PIN</button>
+                            <button class="btn btn-primary w-100" style="background-color: var(--accent-red);"><i class="fa-solid fa-triangle-exclamation"></i> Report Lost</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

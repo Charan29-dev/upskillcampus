@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpSkill Bank - Admin Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon" style="background: linear-gradient(135deg, #ef4444, #f59e0b);"><i class="fa-solid fa-shield-halved"></i></div>
+                <h2>Admin Portal</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-chart-line"></i> Bank Summary</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-users"></i> All Accounts</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> Search Account</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-file-invoice"></i> Reports</a>
+            </nav>
+            <div class="nav-footer">
+                <a href="login.html" class="nav-item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search accounts...">
+                </div>
+                <div class="user-actions">
+                    <div class="user-profile">
+                        <div class="avatar" style="background: var(--accent-red); display: flex; align-items: center; justify-content: center; font-weight: bold; border: none; font-size: 20px;">A</div>
+                        <div class="user-info">
+                            <span class="user-name">System Admin</span>
+                            <span class="user-role">Superuser</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="page-header">
+                    <h1>Bank Summary Report</h1>
+                    <p>Overview of all operations and deposits</p>
+                </div>
+
+                <div class="summary-cards">
+                    <div class="summary-card">
+                        <div class="summary-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="summary-info">
+                            <h4>Total Accounts</h4>
+                            <div class="value">1,248</div>
+                        </div>
+                    </div>
+                    <div class="summary-card green">
+                        <div class="summary-icon"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="summary-info">
+                            <h4>Active Accounts</h4>
+                            <div class="value">1,102</div>
+                        </div>
+                    </div>
+                    <div class="summary-card purple">
+                        <div class="summary-icon"><i class="fa-solid fa-vault"></i></div>
+                        <div class="summary-info">
+                            <h4>Total Deposits</h4>
+                            <div class="value">₹14.2M</div>
+                        </div>
+                    </div>
+                    <div class="summary-card orange">
+                        <div class="summary-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                        <div class="summary-info">
+                            <h4>Savings / Current</h4>
+                            <div class="value">68% / 32%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="admin-table-container">
+                    <div style="padding: 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color);">
+                        <h3 style="font-size: 18px; font-weight: 600;">Recent Accounts</h3>
+                        <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 13px;"><i class="fa-solid fa-filter"></i> Filter</button>
+                    </div>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Acc No</th>
+                                <th>Name</th>
+                                <th>Type</th>
+                                <th>Balance</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span style="font-family: monospace;">ACC1001</span></td>
+                                <td><div style="font-weight: 500;">John Doe</div><div style="font-size: 12px; color: var(--text-secondary);">john@example.com</div></td>
+                                <td>Savings</td>
+                                <td style="font-weight: 500;">₹42,500.00</td>
+                                <td><span class="status-badge status-active">ACTIVE</span></td>
+                                <td><button class="icon-btn" style="font-size: 16px;"><i class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: monospace;">ACC1002</span></td>
+                                <td><div style="font-weight: 500;">Alice Smith</div><div style="font-size: 12px; color: var(--text-secondary);">alice@example.com</div></td>
+                                <td>Current</td>
+                                <td style="font-weight: 500;">₹128,400.00</td>
+                                <td><span class="status-badge status-active">ACTIVE</span></td>
+                                <td><button class="icon-btn" style="font-size: 16px;"><i class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td><span style="font-family: monospace;">ACC1003</span></td>
+                                <td><div style="font-weight: 500;">Bob Jones</div><div style="font-size: 12px; color: var(--text-secondary);">bob@example.com</div></td>
+                                <td>Fixed Deposit</td>
+                                <td style="font-weight: 500;">₹500,000.00</td>
+                                <td><span class="status-badge status-inactive">INACTIVE</span></td>
+                                <td><button class="icon-btn" style="font-size: 16px;"><i class="fa-solid fa-ellipsis-vertical"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

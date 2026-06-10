@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpSkill Bank - Accounts</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <h2>UpSkill Bank</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item"><i class="fa-solid fa-border-all"></i> Dashboard</a>
+                <a href="transfer.html" class="nav-item"><i class="fa-solid fa-money-bill-transfer"></i> Transfer Funds</a>
+                <a href="accounts.html" class="nav-item active"><i class="fa-solid fa-wallet"></i> Accounts</a>
+                <a href="cards.html" class="nav-item"><i class="fa-solid fa-credit-card"></i> Cards</a>
+                <a href="analytics.html" class="nav-item"><i class="fa-solid fa-chart-pie"></i> Analytics</a>
+                <a href="settings.html" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+            </nav>
+            <div class="nav-footer">
+                <a href="login.html" class="nav-item"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="user-actions">
+                    <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=John+Doe&background=3b82f6&color=fff&rounded=true" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">John Doe</span>
+                            <span class="user-role">ACC1001</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="page-header">
+                    <h1>My Accounts</h1>
+                    <p>Manage your savings, current, and fixed deposit accounts</p>
+                </div>
+                <div class="summary-cards">
+                    <div class="summary-card">
+                        <div class="summary-icon"><i class="fa-solid fa-piggy-bank"></i></div>
+                        <div class="summary-info">
+                            <h4>Savings Account</h4>
+                            <div class="value">₹42,500.00</div>
+                            <span class="status-badge status-active">ACC1001</span>
+                        </div>
+                    </div>
+                    <div class="summary-card purple">
+                        <div class="summary-icon"><i class="fa-solid fa-vault"></i></div>
+                        <div class="summary-info">
+                            <h4>Fixed Deposit</h4>
+                            <div class="value">₹150,000.00</div>
+                            <span class="status-badge status-active">ACC1008</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

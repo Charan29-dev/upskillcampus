@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayVault - Link Bank</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <h2 style="text-align: center;">Link Bank Account</h2>
+            <p style="text-align: center;">Add an external bank to start making payments</p>
+            
+            <form id="linkBankForm" action="index.html">
+                <div class="form-group">
+                    <label>Select Your Bank</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <select id="bankName" required>
+                            <option value="State Bank of India">State Bank of India</option>
+                            <option value="HDFC Bank">HDFC Bank</option>
+                            <option value="ICICI Bank">ICICI Bank</option>
+                            <option value="Canara Bank">Canara Bank</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Account Number</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-hashtag"></i>
+                        <input type="text" id="bankAccNo" placeholder="Enter Account Number" required>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary w-100" style="margin-top: 10px; font-size: 16px; padding: 14px;">
+                    Link Bank Securely <i class="fa-solid fa-shield-check"></i>
+                </button>
+            </form>
+            
+            <div class="auth-links" style="text-align: center;">
+                <p><a href="index.html">Skip for now (Go to Dashboard)</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js?v=3"></script>
+</body>
+</html>
